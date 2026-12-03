@@ -1,6 +1,6 @@
 # mElo
 
-A C++ experiment in multidimensional Elo ratings: each player has an Elo rating plus a vector used to model matchup-specific strengths. Included trainers demonstrate cyclic matchups with Rock Paper Scissors and Rock Paper Scissors Lizard Spock, alongside a trainer for recorded winner/loser pairs.
+An implementation of [Re-evaluating Evaluation](https://arxiv.org/abs/1806.02643) which introduces multidimensional Elo ratings: each player has an Elo rating plus a vector used to model matchup-specific strengths. Included trainers demonstrate cyclic matchups with Rock Paper Scissors and Rock Paper Scissors Lizard Spock, alongside a trainer for recorded winner/loser pairs.
 
 ## Build and run
 
